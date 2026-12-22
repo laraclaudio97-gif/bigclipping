@@ -12,10 +12,11 @@ app.use(express.static(__dirname));
 
 // Home page
 app.get("/", (req, res) => {
-  res.sendFile(path.join(__dirname, "index.html."));
+  res.sendFile(path.join(__dirname, "index.html"));
 });
 
 // Backend health check
+
 app.get("/api/health", (req, res) => {
   res.json({
     status: "online",
